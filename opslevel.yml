@@ -1,0 +1,12 @@
+version: 1
+language: Python
+description: dbt (data build tool) enables data analysts and engineers to transform
+  their data using the same practices that software engineers use to build applications.
+repositories:
+- name: ConsultingMD/dbt-core
+  path: /
+  provider: github
+- name: ConsultingMD/dbt-core
+  path: /platform
+  provider: github
+  display_name: Platform Folder
